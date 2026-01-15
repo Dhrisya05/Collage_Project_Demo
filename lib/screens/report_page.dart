@@ -679,60 +679,60 @@ class ReportPageState extends State<ReportPage> {
                       ),
 
                       // Pie Chart Button
-                      TextButton(
-                        onPressed: () {
-                          receiptProvider.setChartType(ChartType.bar);
-                        },
-                        style: TextButton.styleFrom(
-                          backgroundColor: chartType == ChartType.bar
-                              ? purple80
-                              : Colors.white,
-                          minimumSize: const Size(10, 50),
-                          shape: RoundedRectangleBorder(
-                            side: BorderSide(
-                              color: chartType == ChartType.bar
-                                  ? Colors.transparent
-                                  : light60,
-                              width: 1.5,
-                            ),
-                          ),
-                        ),
-                        child: Icon(
-                          Icons.bar_chart,
-                          color:
-                              chartType == ChartType.bar ? light80 : purple100,
-                        ),
-                      ),
+                      // TextButton(
+                      //   onPressed: () {
+                      //     receiptProvider.setChartType(ChartType.bar);
+                      //   },
+                      //   style: TextButton.styleFrom(
+                      //     backgroundColor: chartType == ChartType.bar
+                      //         ? purple80
+                      //         : Colors.white,
+                      //     minimumSize: const Size(10, 50),
+                      //     shape: RoundedRectangleBorder(
+                      //       side: BorderSide(
+                      //         color: chartType == ChartType.bar
+                      //             ? Colors.transparent
+                      //             : light60,
+                      //         width: 1.5,
+                      //       ),
+                      //     ),
+                      //   ),
+                      //   child: Icon(
+                      //     Icons.bar_chart,
+                      //     color:
+                      //         chartType == ChartType.bar ? light80 : purple100,
+                      //   ),
+                      // ),
 
                       // Line Chart Button
-                      TextButton(
-                        onPressed: () {
-                          receiptProvider.setChartType(ChartType.line);
-                        },
-                        style: TextButton.styleFrom(
-                          backgroundColor: chartType == ChartType.line
-                              ? purple80
-                              : Colors.white,
-                          minimumSize: const Size(10, 50),
-                          shape: RoundedRectangleBorder(
-                            borderRadius: const BorderRadius.only(
-                              topRight: Radius.circular(8),
-                              bottomRight: Radius.circular(8),
-                            ),
-                            side: BorderSide(
-                              color: chartType == ChartType.line
-                                  ? Colors.transparent
-                                  : light60,
-                              width: 1.5,
-                            ),
-                          ),
-                        ),
-                        child: Icon(
-                          Icons.show_chart, // Line chart icon
-                          color:
-                              chartType == ChartType.line ? light80 : purple100,
-                        ),
-                      ),
+                      // TextButton(
+                      //   onPressed: () {
+                      //     receiptProvider.setChartType(ChartType.line);
+                      //   },
+                      //   style: TextButton.styleFrom(
+                      //     backgroundColor: chartType == ChartType.line
+                      //         ? purple80
+                      //         : Colors.white,
+                      //     minimumSize: const Size(10, 50),
+                      //     shape: RoundedRectangleBorder(
+                      //       borderRadius: const BorderRadius.only(
+                      //         topRight: Radius.circular(8),
+                      //         bottomRight: Radius.circular(8),
+                      //       ),
+                      //       side: BorderSide(
+                      //         color: chartType == ChartType.line
+                      //             ? Colors.transparent
+                      //             : light60,
+                      //         width: 1.5,
+                      //       ),
+                      //     ),
+                      //   ),
+                      //   child: Icon(
+                      //     Icons.show_chart, // Line chart icon
+                      //     color:
+                      //         chartType == ChartType.line ? light80 : purple100,
+                      //   ),
+                      // ),
                     ],
                   ),
                   const SizedBox(height: 10),

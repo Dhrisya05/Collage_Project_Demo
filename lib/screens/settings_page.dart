@@ -370,62 +370,62 @@ class SettingsPageState extends State<SettingsPage> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      SettingsMenuItem(
-                        icon: Icons.category_outlined,
-                        text: "Manage Categories",
-                        iconBackgroundColor: purple20,
-                        iconColor: purple100,
-                        onTap: () {
-                          Navigator.push(
-                            context,
-                            MaterialPageRoute(
-                                builder: (context) => CategoryPage()),
-                          ).then((_) {
-                            if (mounted) {
-                              setState(() {
-                                // Perform updates only if the widget is still active
-                              });
-                            }
-                          });
-                        },
-                      ),
-                      SettingsMenuItem(
-                        icon: Icons.savings_outlined,
-                        text: "Manage Budgets",
-                        iconBackgroundColor: purple20,
-                        iconColor: purple100,
-                        onTap: () {
-                          Navigator.push(
-                            context,
-                            MaterialPageRoute(
-                                builder: (context) => BudgetPage()),
-                          ).then((_) {
-                            if (mounted) {
-                              setState(() {
-                                // Perform updates only if the widget is still active
-                              });
-                            }
-                          });
-                        },
-                      ),
-                      SettingsMenuItem(
-                        icon: Icons.attach_money,
-                        text: "Choose Currency",
-                        iconBackgroundColor: purple20,
-                        iconColor: purple100,
-                        onTap: () => _showCurrencyPicker(context),
-                        trailingTextBuilder: () =>
-                            "$currencyCode $currencySymbol",
-                      ),
-                      SettingsMenuItem(
-                        icon: Icons.feedback_outlined,
-                        text: "Feedback",
-                        iconBackgroundColor: purple20,
-                        iconColor: purple100,
-                        onTap: () {
-                          FeedbackDialog.showFeedbackDialog(context);
-                        },
-                      ),
+                      // SettingsMenuItem(
+                      //   icon: Icons.category_outlined,
+                      //   text: "Manage Categories",
+                      //   iconBackgroundColor: purple20,
+                      //   iconColor: purple100,
+                      //   onTap: () {
+                      //     Navigator.push(
+                      //       context,
+                      //       MaterialPageRoute(
+                      //           builder: (context) => CategoryPage()),
+                      //     ).then((_) {
+                      //       if (mounted) {
+                      //         setState(() {
+                      //           // Perform updates only if the widget is still active
+                      //         });
+                      //       }
+                      //     });
+                      //   },
+                      // ),
+                      // SettingsMenuItem(
+                      //   icon: Icons.savings_outlined,
+                      //   text: "Manage Budgets",
+                      //   iconBackgroundColor: purple20,
+                      //   iconColor: purple100,
+                      //   onTap: () {
+                      //     Navigator.push(
+                      //       context,
+                      //       MaterialPageRoute(
+                      //           builder: (context) => BudgetPage()),
+                      //     ).then((_) {
+                      //       if (mounted) {
+                      //         setState(() {
+                      //           // Perform updates only if the widget is still active
+                      //         });
+                      //       }
+                      //     });
+                      //   },
+                      // ),
+                      // SettingsMenuItem(
+                      //   icon: Icons.attach_money,
+                      //   text: "Choose Currency",
+                      //   iconBackgroundColor: purple20,
+                      //   iconColor: purple100,
+                      //   onTap: () => _showCurrencyPicker(context),
+                      //   trailingTextBuilder: () =>
+                      //       "$currencyCode $currencySymbol",
+                      // ),
+                      // SettingsMenuItem(
+                      //   icon: Icons.feedback_outlined,
+                      //   text: "Feedback",
+                      //   iconBackgroundColor: purple20,
+                      //   iconColor: purple100,
+                      //   onTap: () {
+                      //     FeedbackDialog.showFeedbackDialog(context);
+                      //   },
+                      // ),
                       SettingsMenuItem(
                         icon: Icons.logout,
                         text: "Logout",

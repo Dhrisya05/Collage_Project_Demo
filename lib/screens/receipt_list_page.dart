@@ -430,20 +430,20 @@ class ReceiptListPageState extends State<ReceiptListPage> {
         ),
         elevation: 4,
         children: [
-          SpeedDialChild(
-            child: Icon(Icons.camera_alt), // Icon for extracting text
-            backgroundColor: Colors.blue,
-            label: 'Extract from Image',
-            labelStyle: TextStyle(fontSize: 16),
-            onTap: () {
-              // Handle extracting text from image
-              Navigator.push(
-                  context,
-                  MaterialPageRoute(
-                    builder: (context) => ExtractPage(),
-                  ));
-            },
-          ),
+          // SpeedDialChild(
+          //   child: Icon(Icons.camera_alt), // Icon for extracting text
+          //   backgroundColor: Colors.blue,
+          //   label: 'Extract from Image',
+          //   labelStyle: TextStyle(fontSize: 16),
+          //   onTap: () {
+          //     // Handle extracting text from image
+          //     Navigator.push(
+          //         context,
+          //         MaterialPageRoute(
+          //           builder: (context) => ExtractPage(),
+          //         ));
+          //   },
+          // ),
           SpeedDialChild(
             child: Icon(Icons.edit), // Icon for manual input
             backgroundColor: Colors.green,

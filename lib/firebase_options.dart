@@ -50,11 +50,11 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyAi5hsdFqREf12wZTwadnVN3lK47we7tYU',
-    appId: '1:770302644204:android:0ae71f86dfcf65b9747ac9',
-    messagingSenderId: '770302644204',
-    projectId: 'receipt-manager-b3afe',
-    storageBucket: 'receipt-manager-b3afe.appspot.com',
+    apiKey: 'AIzaSyD1rfAK5tcgCx-sxuPDwpjettNDsBEwHwc',
+    appId: '1:419854377026:android:c8122a734d6c687d778ddb',
+    messagingSenderId: '419854377026',
+    projectId: 'billtotext-d4700',
+    storageBucket: 'billtotext-d4700.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(

@@ -303,41 +303,6 @@ class HomePageState extends State<HomePage> {
               const SizedBox(width: 16),
               Expanded(
                 child: _buildActionButton(
-                  icon: Icons.category,
-                  label: "Set Categories",
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => CategoryPage(),
-                      ),
-                    );
-                  },
-                ),
-              ),
-            ],
-          ),
-          const SizedBox(height: 16),
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Expanded(
-                child: _buildActionButton(
-                  icon: Icons.attach_money,
-                  label: "Set Budget",
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => BudgetPage(),
-                      ),
-                    );
-                  },
-                ),
-              ),
-              const SizedBox(width: 16),
-              Expanded(
-                child: _buildActionButton(
                   icon: Icons.analytics,
                   label: "View Summary",
                   onPressed: () {
@@ -352,6 +317,41 @@ class HomePageState extends State<HomePage> {
               ),
             ],
           ),
+          // const SizedBox(height: 16),
+          // Row(
+          //   mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          //   children: [
+          //     Expanded(
+          //       child: _buildActionButton(
+          //         icon: Icons.attach_money,
+          //         label: "Set Budget",
+          //         onPressed: () {
+          //           Navigator.push(
+          //             context,
+          //             MaterialPageRoute(
+          //               builder: (context) => BudgetPage(),
+          //             ),
+          //           );
+          //         },
+          //       ),
+          //     ),
+          //     const SizedBox(width: 16),
+          //     Expanded(
+          //       child: _buildActionButton(
+          //         icon: Icons.analytics,
+          //         label: "View Summary",
+          //         onPressed: () {
+          //           Navigator.push(
+          //             context,
+          //             MaterialPageRoute(
+          //               builder: (context) => SummaryPage(),
+          //             ),
+          //           );
+          //         },
+          //       ),
+          //     ),
+          //   ],
+          // ),
         ],
       ),
     );
